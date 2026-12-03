@@ -38,6 +38,7 @@
             //22222
             //BBBBBBB
             Console.WriteLine("Hello, World!");
+            Console.WriteLine("Hello, World!");
         }
 
     }
