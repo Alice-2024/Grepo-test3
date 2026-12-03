@@ -30,13 +30,6 @@
             Console.WriteLine("Hello, World!");
             Console.WriteLine("Hello, World!");
             Console.WriteLine("Hello, World!");
-            //11111111
-            //2222
-<<<<<<< HEAD
-            //AAAAAAAA
-=======
-            //333333
->>>>>>> test1203
         }
 
     }
