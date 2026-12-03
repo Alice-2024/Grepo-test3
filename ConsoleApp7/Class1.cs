@@ -30,8 +30,7 @@
             Console.WriteLine("Hello, World!");
             Console.WriteLine("Hello, World!");
             Console.WriteLine("Hello, World!");
-            //AAAAAAAAAA
-
+            // Using the new LINQ method introduced in C# 10
         }
 
     }
