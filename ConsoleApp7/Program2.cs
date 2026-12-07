@@ -19,6 +19,7 @@
             //GGGGGG
             //HHHHHHHH
             //111111111
+            Console.WriteLine("Hello, World!");
         }
 
         public class Program3
