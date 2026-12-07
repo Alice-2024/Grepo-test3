@@ -10,16 +10,6 @@
             Console.WriteLine("Hello, World!");
             Console.WriteLine("Hello, World!");
             Console.WriteLine("Hello, World!");
-            //AAAAA
-            //BBBBBB
-            //CCCCCCCC
-            //DDDDDD
-            //EEEEE
-            //FFFFFFFFF
-            //GGGGGG
-            //HHHHHHHH
-            //111111111
-            Console.WriteLine("Hello, World!");
         }
 
         public class Program3
