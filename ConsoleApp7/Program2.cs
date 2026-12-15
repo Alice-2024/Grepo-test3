@@ -10,9 +10,7 @@
             Console.WriteLine("Hello, World!");
             //AAA
             //BBB
-            //CCC
-            //DDD
-            //EEE
+
         }
 
         public class Program3
