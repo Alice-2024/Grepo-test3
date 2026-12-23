@@ -8,14 +8,6 @@
             Console.WriteLine("Hello, World!");
             Console.WriteLine("Hello, World!");
             Console.WriteLine("Hello, World!");
-            //AAA
-            //BBB
-            //CCC
-            //DDD
-            //EEE
-            //FFF
-            //GGG
-            //HHH
         }
 
         public class Program3
